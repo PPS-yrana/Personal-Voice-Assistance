@@ -1,0 +1,8 @@
+{
+  "name": "SUSAN",
+  "description": "A real-time, voice-to-voice AI assistant with Senior Developer and Architect capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

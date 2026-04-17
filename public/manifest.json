@@ -1,0 +1,21 @@
+{
+  "name": "SUSAN Neural Interface",
+  "short_name": "SUSAN",
+  "description": "Real-time voice-to-voice AI assistant with Senior Developer capabilities.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#00f2ff",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/susan-ai/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/susan-ai/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
